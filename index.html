@@ -1,0 +1,2098 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RV Armor – The Last RV Roof You Will Ever Need</title>
+  <meta name="description" content="RV Armor is a seamless, permanent RV roof system with a true lifetime warranty on materials and labor. Nationwide mobile installation – we come to you." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    /* ===== RESET & BASE ===== */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; font-size: 16px; }
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      color: #1a1a2e;
+      background: #fff;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    button { cursor: pointer; border: none; background: none; font-family: inherit; }
+
+    /* ===== COLOR TOKENS ===== */
+    :root {
+      --navy:    #0f1d3a;
+      --navy2:   #1a2f5e;
+      --orange:  #f47c20;
+      --orange2: #e06910;
+      --light:   #f5f7fb;
+      --mid:     #e8ecf5;
+      --text:    #1a1a2e;
+      --muted:   #5a6680;
+      --white:   #ffffff;
+      --radius:  12px;
+      --shadow:  0 4px 24px rgba(15,29,58,.10);
+      --shadow-lg: 0 8px 48px rgba(15,29,58,.16);
+    }
+
+    /* ===== UTILITIES ===== */
+    .container { max-width: 1140px; margin: 0 auto; padding: 0 24px; }
+    .section { padding: 96px 0; }
+    .section-sm { padding: 64px 0; }
+    .badge {
+      display: inline-block;
+      background: rgba(244,124,32,.12);
+      color: var(--orange);
+      font-size: .75rem;
+      font-weight: 700;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    .badge-white {
+      background: rgba(255,255,255,.2);
+      color: #fff;
+    }
+    .section-title {
+      font-size: clamp(1.75rem, 3vw, 2.5rem);
+      font-weight: 800;
+      line-height: 1.2;
+      color: var(--navy);
+      margin-bottom: 16px;
+    }
+    .section-sub {
+      font-size: 1.0625rem;
+      color: var(--muted);
+      max-width: 600px;
+      margin-bottom: 48px;
+    }
+    .section-title--white { color: #fff; }
+    .section-sub--white { color: rgba(255,255,255,.72); }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 14px 28px;
+      border-radius: var(--radius);
+      font-size: .9375rem;
+      font-weight: 700;
+      transition: transform .15s, box-shadow .15s, background .15s;
+    }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-primary {
+      background: var(--orange);
+      color: #fff;
+      box-shadow: 0 4px 16px rgba(244,124,32,.35);
+    }
+    .btn-primary:hover { background: var(--orange2); box-shadow: 0 6px 24px rgba(244,124,32,.45); }
+    .btn-outline {
+      background: transparent;
+      color: #fff;
+      border: 2px solid rgba(255,255,255,.45);
+    }
+    .btn-outline:hover { border-color: #fff; background: rgba(255,255,255,.08); }
+    .btn-dark {
+      background: var(--navy);
+      color: #fff;
+      box-shadow: 0 4px 16px rgba(15,29,58,.22);
+    }
+    .btn-dark:hover { background: var(--navy2); }
+    .text-center { text-align: center; }
+    .text-orange { color: var(--orange); }
+
+    /* ===== HEADER / NAV ===== */
+    #header {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 1000;
+      background: rgba(255,255,255,.96);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--mid);
+      transition: box-shadow .2s;
+    }
+    #header.scrolled { box-shadow: var(--shadow); }
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 72px;
+      gap: 24px;
+    }
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 1.375rem;
+      font-weight: 900;
+      color: var(--navy);
+      letter-spacing: -.02em;
+      flex-shrink: 0;
+    }
+    .nav-logo .logo-icon {
+      width: 42px;
+      height: 42px;
+      background: var(--navy);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .nav-logo .logo-icon svg { width: 26px; height: 26px; fill: var(--orange); }
+    .nav-logo span { color: var(--orange); }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      list-style: none;
+    }
+    .nav-links a {
+      font-size: .875rem;
+      font-weight: 600;
+      color: var(--muted);
+      padding: 6px 10px;
+      border-radius: 8px;
+      transition: color .15s, background .15s;
+    }
+    .nav-links a:hover { color: var(--navy); background: var(--light); }
+    .nav-cta { display: flex; align-items: center; gap: 12px; }
+    .nav-phone {
+      font-size: .875rem;
+      font-weight: 700;
+      color: var(--navy);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .nav-phone svg { width: 16px; height: 16px; fill: var(--orange); }
+    .nav-hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      padding: 8px;
+      cursor: pointer;
+    }
+    .nav-hamburger span {
+      display: block;
+      width: 22px;
+      height: 2px;
+      background: var(--navy);
+      border-radius: 2px;
+      transition: transform .2s, opacity .2s;
+    }
+    .mobile-menu {
+      display: none;
+      flex-direction: column;
+      background: #fff;
+      border-top: 1px solid var(--mid);
+      padding: 16px 24px 24px;
+      gap: 4px;
+    }
+    .mobile-menu a {
+      font-size: .9375rem;
+      font-weight: 600;
+      color: var(--navy);
+      padding: 10px 0;
+      border-bottom: 1px solid var(--mid);
+      display: block;
+    }
+    .mobile-menu a:last-child { border-bottom: none; }
+    .mobile-menu .btn { margin-top: 12px; justify-content: center; }
+
+    /* ===== HERO ===== */
+    #hero {
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      background: var(--navy);
+      overflow: hidden;
+      padding-top: 72px;
+    }
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 80% 60% at 70% 50%, rgba(244,124,32,.12) 0%, transparent 70%),
+        radial-gradient(ellipse 60% 80% at 20% 80%, rgba(26,47,94,.8) 0%, transparent 60%);
+    }
+    .hero-grid {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(255,255,255,.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,.03) 1px, transparent 1px);
+      background-size: 60px 60px;
+    }
+    .hero-inner {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      align-items: center;
+      padding: 80px 0;
+    }
+    .hero-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(244,124,32,.15);
+      border: 1px solid rgba(244,124,32,.3);
+      color: #ffb366;
+      font-size: .8125rem;
+      font-weight: 700;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 20px;
+    }
+    .hero-tag::before {
+      content: '';
+      display: block;
+      width: 6px; height: 6px;
+      border-radius: 50%;
+      background: var(--orange);
+      animation: pulse 2s infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: .5; transform: scale(1.3); }
+    }
+    .hero-title {
+      font-size: clamp(2.25rem, 5vw, 3.5rem);
+      font-weight: 900;
+      line-height: 1.1;
+      color: #fff;
+      letter-spacing: -.02em;
+      margin-bottom: 20px;
+    }
+    .hero-title .highlight {
+      color: var(--orange);
+      position: relative;
+    }
+    .hero-desc {
+      font-size: 1.125rem;
+      color: rgba(255,255,255,.72);
+      margin-bottom: 36px;
+      max-width: 480px;
+    }
+    .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; }
+    .hero-stats {
+      display: flex;
+      gap: 32px;
+      margin-top: 48px;
+      padding-top: 32px;
+      border-top: 1px solid rgba(255,255,255,.1);
+    }
+    .hero-stat-num {
+      font-size: 1.75rem;
+      font-weight: 900;
+      color: #fff;
+      line-height: 1;
+    }
+    .hero-stat-num span { color: var(--orange); }
+    .hero-stat-label { font-size: .8125rem; color: rgba(255,255,255,.55); margin-top: 4px; font-weight: 500; }
+    .hero-visual {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .hero-card {
+      background: rgba(255,255,255,.06);
+      border: 1px solid rgba(255,255,255,.1);
+      border-radius: 16px;
+      padding: 20px 24px;
+      backdrop-filter: blur(10px);
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      transition: transform .2s;
+    }
+    .hero-card:hover { transform: translateX(4px); }
+    .hero-card-icon {
+      width: 44px; height: 44px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-size: 1.25rem;
+    }
+    .hero-card-icon.orange { background: rgba(244,124,32,.2); }
+    .hero-card-icon.blue { background: rgba(100,149,237,.2); }
+    .hero-card-icon.green { background: rgba(50,205,100,.2); }
+    .hero-card-title { font-size: .9375rem; font-weight: 700; color: #fff; }
+    .hero-card-desc { font-size: .8125rem; color: rgba(255,255,255,.55); margin-top: 2px; }
+    .hero-badge {
+      background: linear-gradient(135deg, rgba(244,124,32,.3), rgba(244,124,32,.1));
+      border: 1px solid rgba(244,124,32,.4);
+      border-radius: 16px;
+      padding: 20px 24px;
+      text-align: center;
+    }
+    .hero-badge-title { font-size: 1.5rem; font-weight: 900; color: var(--orange); }
+    .hero-badge-sub { font-size: .875rem; color: rgba(255,255,255,.65); margin-top: 4px; }
+
+    /* ===== TRUST BAR ===== */
+    #trust {
+      background: var(--light);
+      border-bottom: 1px solid var(--mid);
+      padding: 20px 0;
+    }
+    .trust-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+    .trust-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: .875rem;
+      font-weight: 600;
+      color: var(--navy);
+    }
+    .trust-icon {
+      width: 32px; height: 32px;
+      border-radius: 8px;
+      background: var(--navy);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: .875rem;
+      flex-shrink: 0;
+    }
+
+    /* ===== HOW IT WORKS ===== */
+    #how-it-works { background: #fff; }
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+      position: relative;
+    }
+    .steps-grid::before {
+      content: '';
+      position: absolute;
+      top: 40px;
+      left: calc(12.5% + 20px);
+      right: calc(12.5% + 20px);
+      height: 2px;
+      background: linear-gradient(90deg, var(--orange), rgba(244,124,32,.2));
+      z-index: 0;
+    }
+    .step-card {
+      text-align: center;
+      position: relative;
+      z-index: 1;
+    }
+    .step-num {
+      width: 80px; height: 80px;
+      border-radius: 50%;
+      background: var(--navy);
+      color: #fff;
+      font-size: 1.375rem;
+      font-weight: 900;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 20px;
+      border: 3px solid var(--orange);
+      position: relative;
+    }
+    .step-num.active { background: var(--orange); }
+    .step-title { font-size: 1rem; font-weight: 700; color: var(--navy); margin-bottom: 8px; }
+    .step-desc { font-size: .875rem; color: var(--muted); }
+
+    /* ===== ADVANTAGES ===== */
+    #advantages { background: var(--light); }
+    .advantages-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+    .adv-card {
+      background: #fff;
+      border-radius: var(--radius);
+      padding: 28px;
+      box-shadow: var(--shadow);
+      border: 1px solid var(--mid);
+      transition: transform .2s, box-shadow .2s;
+    }
+    .adv-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+    .adv-icon {
+      width: 52px; height: 52px;
+      border-radius: 12px;
+      background: var(--navy);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.375rem;
+      margin-bottom: 16px;
+    }
+    .adv-title { font-size: 1rem; font-weight: 700; color: var(--navy); margin-bottom: 8px; }
+    .adv-desc { font-size: .875rem; color: var(--muted); }
+
+    /* ===== COMPATIBILITY ===== */
+    #compatibility { background: var(--navy); }
+    .compat-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: center;
+    }
+    .compat-list { list-style: none; display: flex; flex-direction: column; gap: 12px; }
+    .compat-list li {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: .9375rem;
+      color: rgba(255,255,255,.85);
+      font-weight: 500;
+    }
+    .compat-list .check {
+      width: 24px; height: 24px;
+      border-radius: 50%;
+      background: rgba(244,124,32,.2);
+      border: 1px solid rgba(244,124,32,.5);
+      color: var(--orange);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: .75rem;
+      flex-shrink: 0;
+    }
+    .compat-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+    .compat-col h4 {
+      font-size: .8125rem;
+      font-weight: 700;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      color: var(--orange);
+      margin-bottom: 12px;
+    }
+
+    /* ===== PRICING ===== */
+    #pricing { background: #fff; }
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      max-width: 800px;
+      margin: 0 auto 48px;
+    }
+    .price-card {
+      border-radius: 16px;
+      padding: 36px;
+      border: 2px solid var(--mid);
+    }
+    .price-card--them { background: var(--light); }
+    .price-card--us { background: var(--navy); border-color: var(--orange); }
+    .price-label {
+      font-size: .75rem;
+      font-weight: 700;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+    .price-label--them { color: var(--muted); }
+    .price-label--us { color: var(--orange); }
+    .price-amount { font-size: 2.5rem; font-weight: 900; line-height: 1; margin-bottom: 4px; }
+    .price-amount--them { color: var(--muted); }
+    .price-amount--us { color: #fff; }
+    .price-period { font-size: .875rem; }
+    .price-period--them { color: var(--muted); }
+    .price-period--us { color: rgba(255,255,255,.65); }
+    .price-divider { border: none; border-top: 1px solid; margin: 24px 0; }
+    .price-divider--them { border-color: var(--mid); }
+    .price-divider--us { border-color: rgba(255,255,255,.15); }
+    .price-features { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+    .price-features li {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: .875rem;
+    }
+    .price-features--them li { color: var(--muted); }
+    .price-features--us li { color: rgba(255,255,255,.85); }
+    .price-features .x { color: #e05; font-weight: 700; }
+    .price-features .chk { color: #2ecc71; font-weight: 700; }
+    .pricing-note {
+      background: var(--light);
+      border-radius: var(--radius);
+      padding: 24px 28px;
+      border-left: 4px solid var(--orange);
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    .pricing-note p { font-size: .9375rem; color: var(--muted); }
+    .pricing-note strong { color: var(--navy); }
+
+    /* ===== WARRANTY ===== */
+    #warranty { background: linear-gradient(135deg, var(--navy) 0%, var(--navy2) 100%); }
+    .warranty-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      align-items: center;
+    }
+    .warranty-items { display: flex; flex-direction: column; gap: 20px; }
+    .warranty-item {
+      background: rgba(255,255,255,.06);
+      border: 1px solid rgba(255,255,255,.1);
+      border-radius: var(--radius);
+      padding: 20px 24px;
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+    }
+    .warranty-icon { font-size: 1.5rem; flex-shrink: 0; line-height: 1; }
+    .warranty-item-title { font-size: .9375rem; font-weight: 700; color: #fff; margin-bottom: 4px; }
+    .warranty-item-desc { font-size: .875rem; color: rgba(255,255,255,.6); }
+    .warranty-shield {
+      background: rgba(244,124,32,.12);
+      border: 2px solid rgba(244,124,32,.35);
+      border-radius: 20px;
+      padding: 48px 36px;
+      text-align: center;
+    }
+    .shield-icon { font-size: 5rem; margin-bottom: 16px; line-height: 1; }
+    .shield-title { font-size: 1.5rem; font-weight: 900; color: #fff; margin-bottom: 8px; }
+    .shield-sub { font-size: .9375rem; color: rgba(255,255,255,.65); line-height: 1.5; }
+    .shield-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      justify-content: center;
+      margin-top: 20px;
+    }
+    .shield-tag {
+      background: rgba(244,124,32,.2);
+      border: 1px solid rgba(244,124,32,.4);
+      color: #ffb366;
+      font-size: .75rem;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 999px;
+    }
+
+    /* ===== TESTIMONIALS ===== */
+    #testimonials { background: var(--light); }
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+    .testi-card {
+      background: #fff;
+      border-radius: var(--radius);
+      padding: 28px;
+      box-shadow: var(--shadow);
+      border: 1px solid var(--mid);
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      transition: transform .2s;
+    }
+    .testi-card:hover { transform: translateY(-4px); }
+    .stars { color: #f5a623; font-size: 1rem; letter-spacing: 2px; }
+    .testi-text { font-size: .9375rem; color: var(--text); line-height: 1.65; font-style: italic; }
+    .testi-author { display: flex; align-items: center; gap: 12px; margin-top: auto; }
+    .testi-avatar {
+      width: 44px; height: 44px;
+      border-radius: 50%;
+      background: var(--navy);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1rem;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+    .testi-name { font-size: .875rem; font-weight: 700; color: var(--navy); }
+    .testi-location { font-size: .8125rem; color: var(--muted); }
+    .fb-cta {
+      margin-top: 48px;
+      background: #1877f2;
+      border-radius: var(--radius);
+      padding: 24px 32px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+    .fb-cta p { color: #fff; font-size: 1rem; font-weight: 600; }
+    .fb-cta span { opacity: .8; font-weight: 400; }
+    .btn-fb {
+      background: #fff;
+      color: #1877f2;
+      font-weight: 700;
+      font-size: .9375rem;
+      padding: 10px 20px;
+      border-radius: 8px;
+      transition: opacity .15s;
+      flex-shrink: 0;
+    }
+    .btn-fb:hover { opacity: .9; }
+
+    /* ===== FAQ ===== */
+    #faq { background: #fff; }
+    .faq-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .faq-item {
+      border: 1px solid var(--mid);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+    .faq-question {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 18px 20px;
+      background: none;
+      font-size: .9375rem;
+      font-weight: 700;
+      color: var(--navy);
+      text-align: left;
+      gap: 12px;
+      cursor: pointer;
+      transition: background .15s;
+    }
+    .faq-question:hover { background: var(--light); }
+    .faq-question[aria-expanded="true"] { background: var(--light); }
+    .faq-arrow {
+      width: 20px; height: 20px;
+      border-radius: 50%;
+      background: var(--mid);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: transform .25s, background .15s;
+      font-size: .75rem;
+      color: var(--navy);
+    }
+    .faq-question[aria-expanded="true"] .faq-arrow { transform: rotate(180deg); background: var(--orange); color: #fff; }
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height .3s ease, padding .2s;
+    }
+    .faq-answer.open { max-height: 400px; }
+    .faq-answer-inner { padding: 0 20px 18px; font-size: .875rem; color: var(--muted); line-height: 1.7; }
+
+    /* ===== VIDEO ===== */
+    #video { background: var(--navy); }
+    .video-wrap {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    .video-embed {
+      position: relative;
+      padding-bottom: 56.25%;
+      height: 0;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+    }
+    .video-embed iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+
+    /* ===== ABOUT ===== */
+    #about { background: var(--light); }
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      align-items: center;
+    }
+    .about-img-wrap {
+      position: relative;
+    }
+    .about-img-placeholder {
+      background: linear-gradient(135deg, var(--navy), var(--navy2));
+      border-radius: 20px;
+      padding: 64px 40px;
+      text-align: center;
+      color: #fff;
+    }
+    .about-img-placeholder .big-icon { font-size: 5rem; margin-bottom: 16px; }
+    .about-img-placeholder h3 { font-size: 1.25rem; font-weight: 800; margin-bottom: 8px; }
+    .about-img-placeholder p { font-size: .9375rem; color: rgba(255,255,255,.65); }
+    .about-tag {
+      position: absolute;
+      bottom: -16px;
+      right: -16px;
+      background: var(--orange);
+      color: #fff;
+      border-radius: 12px;
+      padding: 14px 20px;
+      font-size: .875rem;
+      font-weight: 700;
+      box-shadow: var(--shadow);
+    }
+    .about-list { list-style: none; display: flex; flex-direction: column; gap: 16px; margin: 24px 0 32px; }
+    .about-list li {
+      display: flex;
+      gap: 12px;
+      font-size: .9375rem;
+      color: var(--muted);
+    }
+    .about-list .dot {
+      width: 8px; height: 8px;
+      border-radius: 50%;
+      background: var(--orange);
+      margin-top: 7px;
+      flex-shrink: 0;
+    }
+
+    /* ===== INSURANCE ===== */
+    #insurance { background: #fff; }
+    .insurance-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: center;
+    }
+    .insurance-card {
+      background: var(--navy);
+      border-radius: 20px;
+      padding: 40px;
+      color: #fff;
+    }
+    .insurance-card h3 { font-size: 1.5rem; font-weight: 800; margin-bottom: 12px; }
+    .insurance-card p { color: rgba(255,255,255,.7); font-size: .9375rem; line-height: 1.7; margin-bottom: 24px; }
+    .insurance-points { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+    .insurance-points li {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: .875rem;
+      color: rgba(255,255,255,.8);
+    }
+    .insurance-points .chk { color: var(--orange); font-weight: 900; font-size: 1rem; }
+
+    /* ===== CAREERS ===== */
+    #careers { background: var(--light); }
+    .careers-inner {
+      max-width: 720px;
+      margin: 0 auto;
+      text-align: center;
+    }
+    .careers-big-icon { font-size: 4rem; margin-bottom: 16px; }
+    .careers-features {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin: 32px 0;
+    }
+    .career-feat {
+      background: #fff;
+      border-radius: var(--radius);
+      padding: 20px;
+      border: 1px solid var(--mid);
+      font-size: .875rem;
+      font-weight: 600;
+      color: var(--navy);
+    }
+    .career-feat .icon { font-size: 1.5rem; margin-bottom: 8px; }
+
+    /* ===== CONTACT ===== */
+    #contact { background: var(--navy); }
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.6fr;
+      gap: 64px;
+      align-items: start;
+    }
+    .contact-info h2 { color: #fff; font-size: clamp(1.75rem, 3vw, 2.25rem); font-weight: 800; margin-bottom: 12px; }
+    .contact-info p { color: rgba(255,255,255,.65); font-size: .9375rem; margin-bottom: 32px; }
+    .contact-details { display: flex; flex-direction: column; gap: 16px; }
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .contact-item-icon {
+      width: 44px; height: 44px;
+      background: rgba(244,124,32,.2);
+      border: 1px solid rgba(244,124,32,.3);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+      flex-shrink: 0;
+    }
+    .contact-item-label { font-size: .75rem; font-weight: 600; color: rgba(255,255,255,.45); text-transform: uppercase; letter-spacing: .05em; }
+    .contact-item-val { font-size: .9375rem; font-weight: 700; color: #fff; }
+    .contact-item-val a { color: inherit; transition: color .15s; }
+    .contact-item-val a:hover { color: var(--orange); }
+    .contact-form-wrap {
+      background: #fff;
+      border-radius: 20px;
+      padding: 36px;
+      box-shadow: var(--shadow-lg);
+    }
+    .form-title { font-size: 1.25rem; font-weight: 800; color: var(--navy); margin-bottom: 24px; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .form-group { display: flex; flex-direction: column; gap: 6px; margin-bottom: 14px; }
+    .form-group label { font-size: .8125rem; font-weight: 700; color: var(--navy); }
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      border: 2px solid var(--mid);
+      border-radius: 10px;
+      padding: 11px 14px;
+      font-size: .9375rem;
+      font-family: inherit;
+      color: var(--text);
+      background: #fff;
+      transition: border-color .15s, box-shadow .15s;
+      width: 100%;
+    }
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      outline: none;
+      border-color: var(--orange);
+      box-shadow: 0 0 0 3px rgba(244,124,32,.12);
+    }
+    .form-group textarea { resize: vertical; min-height: 100px; }
+    .form-section-label {
+      font-size: .75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .06em;
+      color: var(--muted);
+      margin: 8px 0 4px;
+    }
+    .form-check {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: .8125rem;
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+    .form-check input[type="checkbox"] {
+      width: 16px; height: 16px;
+      margin-top: 2px;
+      flex-shrink: 0;
+      accent-color: var(--orange);
+    }
+    .form-submit {
+      width: 100%;
+      background: var(--orange);
+      color: #fff;
+      font-size: 1rem;
+      font-weight: 700;
+      padding: 15px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: background .15s, transform .15s, box-shadow .15s;
+      border: none;
+      font-family: inherit;
+    }
+    .form-submit:hover {
+      background: var(--orange2);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(244,124,32,.4);
+    }
+    .form-note { font-size: .75rem; color: var(--muted); text-align: center; margin-top: 10px; }
+    .form-success {
+      display: none;
+      background: #f0fdf4;
+      border: 1px solid #86efac;
+      border-radius: 10px;
+      padding: 20px;
+      text-align: center;
+      color: #166534;
+      font-weight: 600;
+      font-size: .9375rem;
+      margin-top: 12px;
+    }
+
+    /* ===== FOOTER ===== */
+    #footer {
+      background: #0a1628;
+      color: rgba(255,255,255,.55);
+      padding: 48px 0 28px;
+    }
+    .footer-inner {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 40px;
+      padding-bottom: 40px;
+      border-bottom: 1px solid rgba(255,255,255,.08);
+    }
+    .footer-brand { }
+    .footer-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 1.25rem;
+      font-weight: 900;
+      color: #fff;
+      margin-bottom: 12px;
+    }
+    .footer-logo .logo-sq {
+      width: 36px; height: 36px;
+      background: var(--orange);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: .75rem;
+      font-weight: 900;
+      color: #fff;
+      letter-spacing: -.01em;
+    }
+    .footer-tagline { font-size: .875rem; line-height: 1.65; }
+    .footer-col h4 {
+      font-size: .8125rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .06em;
+      color: rgba(255,255,255,.35);
+      margin-bottom: 14px;
+    }
+    .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+    .footer-col ul a {
+      font-size: .875rem;
+      color: rgba(255,255,255,.55);
+      transition: color .15s;
+    }
+    .footer-col ul a:hover { color: #fff; }
+    .footer-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 24px;
+      font-size: .8125rem;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .footer-bottom a { color: rgba(255,255,255,.4); transition: color .15s; }
+    .footer-bottom a:hover { color: rgba(255,255,255,.7); }
+
+    /* ===== SCROLL TO TOP ===== */
+    #scroll-top {
+      position: fixed;
+      bottom: 28px;
+      right: 28px;
+      width: 44px; height: 44px;
+      background: var(--orange);
+      color: #fff;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+      cursor: pointer;
+      box-shadow: 0 4px 16px rgba(244,124,32,.4);
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity .25s, transform .25s;
+      z-index: 999;
+      border: none;
+    }
+    #scroll-top.visible { opacity: 1; transform: translateY(0); }
+    #scroll-top:hover { background: var(--orange2); }
+
+    /* ===== ANIMATIONS ===== */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity .55s ease, transform .55s ease;
+    }
+    .fade-in.visible { opacity: 1; transform: translateY(0); }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 1024px) {
+      .hero-inner { grid-template-columns: 1fr; gap: 48px; }
+      .hero-visual { display: grid; grid-template-columns: 1fr 1fr; }
+      .hero-stats { justify-content: flex-start; }
+      .steps-grid { grid-template-columns: repeat(2, 1fr); }
+      .steps-grid::before { display: none; }
+      .compat-grid, .warranty-grid, .about-grid, .insurance-grid { grid-template-columns: 1fr; gap: 40px; }
+      .advantages-grid { grid-template-columns: repeat(2, 1fr); }
+      .testimonials-grid { grid-template-columns: repeat(2, 1fr); }
+      .pricing-grid { grid-template-columns: 1fr; }
+      .contact-grid { grid-template-columns: 1fr; gap: 40px; }
+      .footer-inner { grid-template-columns: 1fr 1fr; }
+      .faq-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 768px) {
+      .nav-links { display: none; }
+      .nav-phone { display: none; }
+      .nav-hamburger { display: flex; }
+      .hero-visual { grid-template-columns: 1fr; }
+      .advantages-grid { grid-template-columns: 1fr; }
+      .testimonials-grid { grid-template-columns: 1fr; }
+      .steps-grid { grid-template-columns: 1fr; }
+      .compat-cols { grid-template-columns: 1fr; }
+      .form-row { grid-template-columns: 1fr; }
+      .footer-inner { grid-template-columns: 1fr; }
+      .footer-bottom { flex-direction: column; text-align: center; }
+      .careers-features { grid-template-columns: 1fr; }
+      .hero-stats { flex-direction: column; gap: 16px; }
+      .trust-inner { justify-content: center; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header id="header">
+  <div class="container">
+    <nav class="nav-inner">
+      <a href="#hero" class="nav-logo">
+        <div class="logo-icon">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 2L3 7v5c0 5.5 3.8 10.7 9 12 5.2-1.3 9-6.5 9-12V7L12 2z"/>
+          </svg>
+        </div>
+        RV <span>Armor</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#how-it-works">How It Works</a></li>
+        <li><a href="#advantages">Advantages</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#warranty">Warranty</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#about">About</a></li>
+      </ul>
+      <div class="nav-cta">
+        <div class="nav-phone">
+          <svg viewBox="0 0 24 24"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+          855-782-7667
+        </div>
+        <a href="#contact" class="btn btn-primary" style="padding:10px 20px;font-size:.875rem;">Get a Quote</a>
+        <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </div>
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="#how-it-works" class="mobile-nav-link">How It Works</a>
+    <a href="#advantages" class="mobile-nav-link">Advantages</a>
+    <a href="#pricing" class="mobile-nav-link">Pricing</a>
+    <a href="#warranty" class="mobile-nav-link">Warranty</a>
+    <a href="#testimonials" class="mobile-nav-link">Reviews</a>
+    <a href="#faq" class="mobile-nav-link">FAQ</a>
+    <a href="#about" class="mobile-nav-link">About</a>
+    <a href="#contact" class="btn btn-primary mobile-nav-link">Get a Free Quote</a>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="container">
+    <div class="hero-inner">
+      <div class="hero-content">
+        <div class="hero-tag">Nationwide Mobile Installation</div>
+        <h1 class="hero-title">
+          The Last RV Roof<br/>You Will Ever <span class="highlight">Need</span>
+        </h1>
+        <p class="hero-desc">
+          A seamless, permanent roofing system with a true lifetime warranty on materials and labor. We come to you — anywhere in the continental US.
+        </p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">Get a Free Quote</a>
+          <a href="#how-it-works" class="btn btn-outline">See How It Works</a>
+        </div>
+        <div class="hero-stats">
+          <div>
+            <div class="hero-stat-num">75<span>K+</span></div>
+            <div class="hero-stat-label">Facebook Followers</div>
+          </div>
+          <div>
+            <div class="hero-stat-num"><span>∞</span></div>
+            <div class="hero-stat-label">Lifetime Warranty</div>
+          </div>
+          <div>
+            <div class="hero-stat-num">50<span>%</span></div>
+            <div class="hero-stat-label">Less Than Alternatives</div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-badge">
+          <div class="shield-icon">🛡️</div>
+          <div class="hero-badge-title">LIFETIME GUARANTEE</div>
+          <div class="hero-badge-sub">Materials &amp; Labor — No Expiration</div>
+        </div>
+        <div class="hero-card">
+          <div class="hero-card-icon orange">🚗</div>
+          <div>
+            <div class="hero-card-title">We Come To You</div>
+            <div class="hero-card-desc">Your driveway, campground, or anywhere in the US</div>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="hero-card-icon blue">⚡</div>
+          <div>
+            <div class="hero-card-title">2–3 Day Installation</div>
+            <div class="hero-card-desc">Certified technicians, quick professional process</div>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="hero-card-icon green">💰</div>
+          <div>
+            <div class="hero-card-title">Starting at $4,560</div>
+            <div class="hero-card-desc">30–50% less than a traditional roof replacement</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TRUST BAR ===== -->
+<div id="trust">
+  <div class="container">
+    <div class="trust-inner">
+      <div class="trust-item">
+        <div class="trust-icon">🇺🇸</div>
+        Made in the USA
+      </div>
+      <div class="trust-item">
+        <div class="trust-icon">🛡️</div>
+        True Lifetime Warranty
+      </div>
+      <div class="trust-item">
+        <div class="trust-icon">🔧</div>
+        Certified Technicians
+      </div>
+      <div class="trust-item">
+        <div class="trust-icon">📍</div>
+        Nationwide Coverage
+      </div>
+      <div class="trust-item">
+        <div class="trust-icon">✅</div>
+        Works With Insurance
+      </div>
+      <div class="trust-item">
+        <div class="trust-icon">💧</div>
+        Zero Maintenance Required
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== HOW IT WORKS ===== -->
+<section class="section" id="how-it-works">
+  <div class="container">
+    <div class="text-center" style="margin-bottom:56px;">
+      <div class="badge">The Process</div>
+      <h2 class="section-title">Simple From Start to Finish</h2>
+      <p class="section-sub" style="margin:0 auto;">No trips to a service center. Our certified technicians bring everything they need directly to you.</p>
+    </div>
+    <div class="steps-grid fade-in">
+      <div class="step-card">
+        <div class="step-num active">1</div>
+        <div class="step-title">Get a Quote</div>
+        <div class="step-desc">Fill out our quick form with details about your RV. We'll provide a custom quote based on length and condition.</div>
+      </div>
+      <div class="step-card">
+        <div class="step-num">2</div>
+        <div class="step-title">Schedule Your Tech</div>
+        <div class="step-desc">We coordinate a certified technician near your location — campground, driveway, storage facility, wherever you are.</div>
+      </div>
+      <div class="step-card">
+        <div class="step-num">3</div>
+        <div class="step-title">2–3 Day Install</div>
+        <div class="step-desc">Your tech arrives and applies the full RV Armor system. We handle repairs, prep, base coats, and finishing — everything.</div>
+      </div>
+      <div class="step-card">
+        <div class="step-num">4</div>
+        <div class="step-title">Lifetime Coverage</div>
+        <div class="step-desc">Your new roof is registered by VIN. You're covered for life — no maintenance, no resealing, no expiration date.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ADVANTAGES ===== -->
+<section class="section" id="advantages">
+  <div class="container">
+    <div class="text-center" style="margin-bottom:56px;">
+      <div class="badge">Why RV Armor</div>
+      <h2 class="section-title">Built to Last a Lifetime</h2>
+      <p class="section-sub" style="margin:0 auto;">Every feature of the RV Armor system is engineered to outperform conventional roofing in every category.</p>
+    </div>
+    <div class="advantages-grid">
+      <div class="adv-card fade-in">
+        <div class="adv-icon">🛡️</div>
+        <div class="adv-title">Guaranteed for Life</div>
+        <div class="adv-desc">True lifetime warranty covering 100% of materials and labor. Non-prorated, fully transferable, tracked by your RV's VIN number.</div>
+      </div>
+      <div class="adv-card fade-in">
+        <div class="adv-icon">🌍</div>
+        <div class="adv-title">Nationwide Service</div>
+        <div class="adv-desc">Our growing network of certified technicians covers the entire continental United States. We come to you, wherever you are.</div>
+      </div>
+      <div class="adv-card fade-in">
+        <div class="adv-icon">💧</div>
+        <div class="adv-title">Completely Seamless</div>
+        <div class="adv-desc">Liquid-applied system creates zero seams — zero seams means zero places for water to penetrate. Guaranteed leak-free for life.</div>
+      </div>
+      <div class="adv-card fade-in">
+        <div class="adv-icon">☀️</div>
+        <div class="adv-title">UV Protection</div>
+        <div class="adv-desc">Advanced UV-resistant formulation protects your RV roof against sun damage, heat, and degradation in any climate.</div>
+      </div>
+      <div class="adv-card fade-in">
+        <div class="adv-icon">💰</div>
+        <div class="adv-title">Affordable</div>
+        <div class="adv-desc">Starting at $4,560 — typically 30–50% less than a traditional tear-off and replacement, with far better long-term value.</div>
+      </div>
+      <div class="adv-card fade-in">
+        <div class="adv-icon">🔧</div>
+        <div class="adv-title">Zero Maintenance</div>
+        <div class="adv-desc">No resealing, no inspections, no maintenance requirements — ever. Just enjoy your RV and let the roof take care of itself.</div>
+      </div>
+      <div class="adv-card fade-in">
+        <div class="adv-icon">🌡️</div>
+        <div class="adv-title">Extreme Temperature Range</div>
+        <div class="adv-desc">Engineered to perform from -75°F to 350°F. Whether you're in Alaska or Arizona, your roof handles it.</div>
+      </div>
+      <div class="adv-card fade-in">
+        <div class="adv-icon">⚖️</div>
+        <div class="adv-title">Lightweight Formula</div>
+        <div class="adv-desc">The solvent-based coating adds minimal weight, preserving your RV's payload capacity and fuel efficiency.</div>
+      </div>
+      <div class="adv-card fade-in">
+        <div class="adv-icon">💪</div>
+        <div class="adv-title">Tear &amp; Wear Resistant</div>
+        <div class="adv-desc">Industrial-grade durability resists tearing, punctures, and wear from tree branches, debris, and the elements.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== COMPATIBILITY ===== -->
+<section class="section" id="compatibility">
+  <div class="container">
+    <div class="compat-grid">
+      <div>
+        <div class="badge badge-white">Universal Compatibility</div>
+        <h2 class="section-title section-title--white">Works on Any RV, Any Roof</h2>
+        <p class="section-sub section-sub--white">Whether you have an old rubber membrane or a modern fiberglass roof, the RV Armor system bonds directly to any material.</p>
+        <div class="compat-cols">
+          <div>
+            <ul class="compat-list">
+              <h4>Roof Types</h4>
+              <li><span class="check">✓</span> EPDM Rubber</li>
+              <li><span class="check">✓</span> Fiberglass</li>
+              <li><span class="check">✓</span> TPO</li>
+              <li><span class="check">✓</span> Metal</li>
+              <li><span class="check">✓</span> Wood</li>
+            </ul>
+          </div>
+          <div>
+            <ul class="compat-list">
+              <h4>RV Types</h4>
+              <li><span class="check">✓</span> Motorhomes</li>
+              <li><span class="check">✓</span> 5th Wheels</li>
+              <li><span class="check">✓</span> Travel Trailers</li>
+              <li><span class="check">✓</span> Pop-ups</li>
+              <li><span class="check">✓</span> Park Models</li>
+            </ul>
+          </div>
+        </div>
+        <div style="margin-top:32px;">
+          <a href="#contact" class="btn btn-primary">Get Your Custom Quote</a>
+        </div>
+      </div>
+      <div style="display:grid;gap:16px;">
+        <div class="hero-card" style="background:rgba(255,255,255,.06);">
+          <div class="hero-card-icon orange">🎨</div>
+          <div>
+            <div class="hero-card-title">Available in 3 Colors</div>
+            <div class="hero-card-desc">White &nbsp;·&nbsp; Gray &nbsp;·&nbsp; Tan</div>
+          </div>
+        </div>
+        <div class="hero-card" style="background:rgba(255,255,255,.06);">
+          <div class="hero-card-icon blue">🔧</div>
+          <div>
+            <div class="hero-card-title">Full Repair Services Included</div>
+            <div class="hero-card-desc">Wood damage, torn areas, vents, skylights &amp; more</div>
+          </div>
+        </div>
+        <div class="hero-card" style="background:rgba(255,255,255,.06);">
+          <div class="hero-card-icon green">📋</div>
+          <div>
+            <div class="hero-card-title">Made in the USA</div>
+            <div class="hero-card-desc">RV Armor products are proudly manufactured in America</div>
+          </div>
+        </div>
+        <div style="background:rgba(244,124,32,.12);border:1px solid rgba(244,124,32,.3);border-radius:12px;padding:20px 24px;">
+          <div style="color:#ffb366;font-size:.8125rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;margin-bottom:8px;">Product System</div>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;">
+            <span style="background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);color:rgba(255,255,255,.8);font-size:.75rem;font-weight:600;padding:4px 10px;border-radius:6px;">Armor Base</span>
+            <span style="background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);color:rgba(255,255,255,.8);font-size:.75rem;font-weight:600;padding:4px 10px;border-radius:6px;">Armor Finish</span>
+            <span style="background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);color:rgba(255,255,255,.8);font-size:.75rem;font-weight:600;padding:4px 10px;border-radius:6px;">Armor Seal</span>
+            <span style="background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);color:rgba(255,255,255,.8);font-size:.75rem;font-weight:600;padding:4px 10px;border-radius:6px;">Flashing Armor</span>
+            <span style="background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);color:rgba(255,255,255,.8);font-size:.75rem;font-weight:600;padding:4px 10px;border-radius:6px;">Armor Clean</span>
+            <span style="background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);color:rgba(255,255,255,.8);font-size:.75rem;font-weight:600;padding:4px 10px;border-radius:6px;">Armor Tape</span>
+            <span style="background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);color:rgba(255,255,255,.8);font-size:.75rem;font-weight:600;padding:4px 10px;border-radius:6px;">Repair Armor</span>
+            <span style="background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);color:rgba(255,255,255,.8);font-size:.75rem;font-weight:600;padding:4px 10px;border-radius:6px;">Primer Armor</span>
+            <span style="background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);color:rgba(255,255,255,.8);font-size:.75rem;font-weight:600;padding:4px 10px;border-radius:6px;">Rust Armor</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PRICING ===== -->
+<section class="section" id="pricing">
+  <div class="container text-center">
+    <div class="badge">Pricing</div>
+    <h2 class="section-title">Smart Investment, Permanent Result</h2>
+    <p class="section-sub" style="margin:0 auto 48px;">Compare the real cost of conventional roofing against the RV Armor system over 10 years.</p>
+    <div class="pricing-grid fade-in">
+      <div class="price-card price-card--them">
+        <div class="price-label price-label--them">The Other Guys</div>
+        <div class="price-amount price-amount--them">$10k–$18k</div>
+        <div class="price-period price-period--them">over 10 years (with maintenance &amp; repairs)</div>
+        <hr class="price-divider price-divider--them"/>
+        <ul class="price-features price-features--them">
+          <li><span class="x">✗</span> Pro-rated or limited warranty</li>
+          <li><span class="x">✗</span> Requires ongoing maintenance</li>
+          <li><span class="x">✗</span> Seams that can crack and leak</li>
+          <li><span class="x">✗</span> Must take RV to a service center</li>
+          <li><span class="x">✗</span> Repeat repairs over time</li>
+        </ul>
+      </div>
+      <div class="price-card price-card--us">
+        <div class="price-label price-label--us">RV Armor System</div>
+        <div class="price-amount price-amount--us">From $4,560</div>
+        <div class="price-period price-period--us">one-time — lifetime coverage included</div>
+        <hr class="price-divider price-divider--us"/>
+        <ul class="price-features price-features--us">
+          <li><span class="chk">✓</span> True lifetime material &amp; labor warranty</li>
+          <li><span class="chk">✓</span> Zero maintenance required — ever</li>
+          <li><span class="chk">✓</span> Completely seamless — zero leak points</li>
+          <li><span class="chk">✓</span> We come to you — anywhere in the US</li>
+          <li><span class="chk">✓</span> Fully transferable (tracked by VIN)</li>
+        </ul>
+      </div>
+    </div>
+    <div class="pricing-note fade-in">
+      <p><strong>Rule of thumb:</strong> $190/linear foot with a $4,560 minimum job total. Additional repairs (wood damage, vents, skylights) are quoted separately and only performed if necessary. <strong>We work with all insurance companies</strong> — ask us about your claim.</p>
+    </div>
+    <div style="margin-top:36px;">
+      <a href="#contact" class="btn btn-primary" style="font-size:1rem;padding:16px 36px;">Get My Custom Quote</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== WARRANTY ===== -->
+<section class="section" id="warranty">
+  <div class="container">
+    <div class="warranty-grid">
+      <div>
+        <div class="badge badge-white">Our Guarantee</div>
+        <h2 class="section-title section-title--white">A Warranty That Actually Means Something</h2>
+        <p class="section-sub section-sub--white">Most warranties are full of fine print, pro-rating, and expiration clauses. Ours isn't.</p>
+        <div class="warranty-items">
+          <div class="warranty-item fade-in">
+            <div class="warranty-icon">🛡️</div>
+            <div>
+              <div class="warranty-item-title">100% Materials &amp; Labor</div>
+              <div class="warranty-item-desc">We cover both the product and the work. If anything goes wrong, we fix it — at no cost to you.</div>
+            </div>
+          </div>
+          <div class="warranty-item fade-in">
+            <div class="warranty-icon">♾️</div>
+            <div>
+              <div class="warranty-item-title">No Expiration Date</div>
+              <div class="warranty-item-desc">Your warranty doesn't run out after 5 or 10 years. It's genuinely lifetime coverage with no fine print.</div>
+            </div>
+          </div>
+          <div class="warranty-item fade-in">
+            <div class="warranty-icon">📋</div>
+            <div>
+              <div class="warranty-item-title">Non-Prorated</div>
+              <div class="warranty-item-desc">You always receive 100% coverage — not a declining percentage that leaves you holding the bill over time.</div>
+            </div>
+          </div>
+          <div class="warranty-item fade-in">
+            <div class="warranty-icon">🔄</div>
+            <div>
+              <div class="warranty-item-title">Fully Transferable</div>
+              <div class="warranty-item-desc">Selling your RV? The warranty transfers to the new owner, adding real resale value to your vehicle.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="warranty-shield fade-in">
+        <div class="shield-icon">🛡️</div>
+        <div class="shield-title">LIFETIME GUARANTEE</div>
+        <div class="shield-sub">
+          Tracked by VIN number. Transferable. Non-prorated.<br/>
+          <strong style="color:#fff;">No maintenance. No resealing. No expiration.</strong>
+        </div>
+        <div class="shield-tags">
+          <span class="shield-tag">Materials</span>
+          <span class="shield-tag">Labor</span>
+          <span class="shield-tag">Transferable</span>
+          <span class="shield-tag">VIN Tracked</span>
+          <span class="shield-tag">Non-Prorated</span>
+          <span class="shield-tag">No Maintenance</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== VIDEO ===== -->
+<section class="section" id="video">
+  <div class="container text-center">
+    <div class="badge badge-white">See It In Action</div>
+    <h2 class="section-title section-title--white" style="margin-bottom:8px;">Watch the RV Armor System</h2>
+    <p class="section-sub section-sub--white" style="margin:0 auto 40px;">See exactly how our certified technicians apply the system and what sets it apart from anything else on the market.</p>
+    <div class="video-wrap fade-in">
+      <div class="video-embed">
+        <iframe
+          src="https://www.youtube.com/embed/O8QD7V6Ap8U"
+          title="The RV Armor Roofing System"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen>
+        </iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TESTIMONIALS ===== -->
+<section class="section" id="testimonials">
+  <div class="container">
+    <div class="text-center" style="margin-bottom:56px;">
+      <div class="badge">Customer Reviews</div>
+      <h2 class="section-title">Thousands of Happy RV Owners</h2>
+      <p class="section-sub" style="margin:0 auto;">Real reviews from real customers across the country.</p>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testi-card fade-in">
+        <div class="stars">★★★★★</div>
+        <div class="testi-text">"Very professional and well worth the money! The technician came right to our campsite and had it done in no time. Can't say enough great things. Thank you RV Armor!"</div>
+        <div class="testi-author">
+          <div class="testi-avatar">M</div>
+          <div>
+            <div class="testi-name">Mike R.</div>
+            <div class="testi-location">Full-time RV'er, Texas</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card fade-in">
+        <div class="stars">★★★★★</div>
+        <div class="testi-text">"5 stars for sure. Very professional service and they come to you to do the work. I no longer worry about leaks. The lifetime warranty gives me complete peace of mind."</div>
+        <div class="testi-author">
+          <div class="testi-avatar">S</div>
+          <div>
+            <div class="testi-name">Susan T.</div>
+            <div class="testi-location">Travel Trailer Owner, Florida</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card fade-in">
+        <div class="stars">★★★★★</div>
+        <div class="testi-text">"A job well done. I love my new lifetime warranty roof. RV Armor did an excellent job. 5 stars! I've already recommended them to everyone in our RV park."</div>
+        <div class="testi-author">
+          <div class="testi-avatar">D</div>
+          <div>
+            <div class="testi-name">Dave &amp; Linda K.</div>
+            <div class="testi-location">5th Wheel Owners, Arizona</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card fade-in">
+        <div class="stars">★★★★★</div>
+        <div class="testi-text">"Our roof had some serious water damage and they handled everything — fixed the wood, applied the whole system, and left it looking brand new. Incredible work."</div>
+        <div class="testi-author">
+          <div class="testi-avatar">J</div>
+          <div>
+            <div class="testi-name">James W.</div>
+            <div class="testi-location">Motorhome Owner, California</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card fade-in">
+        <div class="stars">★★★★★</div>
+        <div class="testi-text">"The price was fair, the tech was professional, and the result exceeded my expectations. Knowing I'll never have to reseal or worry about leaks again is priceless."</div>
+        <div class="testi-author">
+          <div class="testi-avatar">P</div>
+          <div>
+            <div class="testi-name">Patricia M.</div>
+            <div class="testi-location">Travel Trailer, Colorado</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card fade-in">
+        <div class="stars">★★★★★</div>
+        <div class="testi-text">"Worked with our insurance company directly, which made the whole process effortless. I can't believe we waited as long as we did. Our roof is better than new."</div>
+        <div class="testi-author">
+          <div class="testi-avatar">R</div>
+          <div>
+            <div class="testi-name">Robert &amp; Jan H.</div>
+            <div class="testi-location">Park Model Owners, Georgia</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="fb-cta">
+      <p>Join <strong>75,000+ RV lovers</strong> who follow RV Armor on Facebook. <span>Tips, updates, and customer stories every week.</span></p>
+      <a href="https://www.facebook.com" target="_blank" rel="noopener" class="btn-fb">Follow on Facebook</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section class="section" id="faq">
+  <div class="container">
+    <div class="text-center" style="margin-bottom:56px;">
+      <div class="badge">FAQ</div>
+      <h2 class="section-title">Frequently Asked Questions</h2>
+      <p class="section-sub" style="margin:0 auto;">Everything you need to know about the RV Armor system.</p>
+    </div>
+    <div class="faq-grid">
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          How much does it cost?
+          <span class="faq-arrow">▾</span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">A good rule of thumb is $190/linear foot with a $4,560 minimum job total. This is typically 30–50% less than a traditional tear-off and replacement. Any additional repairs (wood damage, vent replacements, etc.) are quoted separately and only done if necessary.</div>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          What types of roofs can you work on?
+          <span class="faq-arrow">▾</span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">RV Armor can be applied to fiberglass, rubber/EPDM, TPO, metal, wood, or virtually any other type of RV roof. The system is compatible with motorhomes, 5th wheels, travel trailers, pop-ups, park models, and semi-trailers.</div>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          Do I have to bring my RV anywhere?
+          <span class="faq-arrow">▾</span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">No. We come to you. Your campground, your driveway, a storage facility — wherever your RV is located in the continental US, we will send a certified technician to you.</div>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          How long does installation take?
+          <span class="faq-arrow">▾</span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">The process generally takes 2 days to complete, however on occasion it can take up to 3 days depending on the size of the RV, the condition of the existing roof, and whether any repairs are needed.</div>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          Can I install it myself?
+          <span class="faq-arrow">▾</span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">No. This system must be installed by one of our trained, certified technicians to ensure quality and to maintain the lifetime warranty. DIY installation is not supported.</div>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          What exactly does the warranty cover?
+          <span class="faq-arrow">▾</span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">The warranty covers 100% of materials and labor for the lifetime of the RV. It is non-prorated, fully transferable (tracked by your RV's VIN number), and has no expiration date. No maintenance is required to keep the warranty valid.</div>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          Do you work with insurance companies?
+          <span class="faq-arrow">▾</span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">Yes. Our dedicated staff will work with your insurance carrier to set you up with the best RV roofing system in the industry. RV Armor is typically less expensive than a traditional re-roof project, making it an excellent value for both the insurance carrier and the client.</div>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          Does the warranty transfer if I sell my RV?
+          <span class="faq-arrow">▾</span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">Yes. The warranty is fully transferable to any new owner. Because it is tracked by the VIN number of the RV, it automatically follows the vehicle — adding tangible resale value when you decide to sell.</div>
+        </div>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:40px;">
+      <p style="color:var(--muted);font-size:.9375rem;margin-bottom:16px;">Still have questions? We'd love to help.</p>
+      <a href="#contact" class="btn btn-dark">Contact Us</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section class="section" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-img-wrap">
+        <div class="about-img-placeholder">
+          <div class="big-icon">🏕️</div>
+          <h3>Lee &amp; Carol Thaxton</h3>
+          <p>Owners &amp; Founders of RV Armor, Inc.</p>
+          <div style="margin-top:16px;font-size:.8125rem;color:rgba(255,255,255,.5);line-height:1.6;">
+            Based in Florida<br/>Operating Nationwide
+          </div>
+        </div>
+        <div class="about-tag">3rd Generation<br/>Roofers 🏗️</div>
+      </div>
+      <div>
+        <div class="badge">Our Story</div>
+        <h2 class="section-title">Built by RV'ers, for RV'ers</h2>
+        <p style="color:var(--muted);font-size:.9375rem;line-height:1.75;margin-bottom:16px;">
+          Lee and Carol Thaxton are RV'ers for life. As avid travelers who lived the RV lifestyle firsthand, they understood exactly how frustrating roof problems could be — the leaks, the constant resealing, the expensive service center trips.
+        </p>
+        <p style="color:var(--muted);font-size:.9375rem;line-height:1.75;margin-bottom:16px;">
+          Lee brought a third generation of roofing expertise to the table. The Thaxton family's deep roots in professional roofing gave RV Armor a technical foundation that no other RV roofing product could match.
+        </p>
+        <ul class="about-list">
+          <li><span class="dot"></span>Based in Florida, serving the entire continental United States</li>
+          <li><span class="dot"></span>Thousands of RV Armor installations completed nationwide</li>
+          <li><span class="dot"></span>Every product Made in the USA</li>
+          <li><span class="dot"></span>Three generations of professional roofing expertise</li>
+        </ul>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;">
+          <a href="#contact" class="btn btn-primary">Get a Quote</a>
+          <a href="tel:8557827667" class="btn btn-dark">855-782-7667</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== INSURANCE ===== -->
+<section class="section" id="insurance">
+  <div class="container">
+    <div class="insurance-grid">
+      <div>
+        <div class="badge">Insurance</div>
+        <h2 class="section-title">We Work With Your Insurance</h2>
+        <p style="color:var(--muted);font-size:.9375rem;line-height:1.75;margin-bottom:24px;">
+          Roof damage is often covered under your RV insurance policy. Our dedicated staff knows how to navigate the claims process to make sure you get the best possible outcome.
+        </p>
+        <p style="color:var(--muted);font-size:.9375rem;line-height:1.75;margin-bottom:32px;">
+          RV Armor is typically less expensive than a traditional re-roof project, yet offers a much better long-term value — for both the insurance carrier and the RV owner.
+        </p>
+        <a href="#contact" class="btn btn-primary">Talk to Our Team</a>
+      </div>
+      <div class="insurance-card">
+        <h3>All Insurance Companies Welcome</h3>
+        <p>Our team handles communication with your carrier so you don't have to. We've worked with every major insurance company in the US.</p>
+        <ul class="insurance-points">
+          <li><span class="chk">✓</span> Dedicated insurance coordination staff</li>
+          <li><span class="chk">✓</span> Documentation and photos provided</li>
+          <li><span class="chk">✓</span> Typically approved as cost-effective alternative</li>
+          <li><span class="chk">✓</span> No out-of-pocket surprises</li>
+          <li><span class="chk">✓</span> Works with all major carriers</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CAREERS ===== -->
+<section class="section-sm" id="careers">
+  <div class="container">
+    <div class="careers-inner text-center">
+      <div class="careers-big-icon">🚐</div>
+      <div class="badge">Tech Opportunities</div>
+      <h2 class="section-title">Work While You Travel</h2>
+      <p class="section-sub" style="margin:0 auto 0;">Want to work while traveling this beautiful country of ours? We're looking for like-minded people to join our ever-growing team of certified RV Armor technicians.</p>
+      <div class="careers-features">
+        <div class="career-feat">
+          <div class="icon">🗺️</div>
+          Travel the US
+        </div>
+        <div class="career-feat">
+          <div class="icon">💰</div>
+          Earn Great Pay
+        </div>
+        <div class="career-feat">
+          <div class="icon">🏕️</div>
+          Full-time RV'ers Welcome
+        </div>
+      </div>
+      <p style="color:var(--muted);font-size:.9375rem;margin-bottom:28px;">Full-time RV'ers are a great fit for us! If you're already on the road and looking for meaningful work, we'd love to hear from you.</p>
+      <a href="#contact" class="btn btn-dark" style="font-size:1rem;padding:14px 32px;">Apply Today</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section class="section" id="contact">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="badge badge-white">Get In Touch</div>
+        <h2>Ready for Your New Roof?</h2>
+        <p>Fill out the form and our team will reach out to discuss your RV, answer any questions, and provide a custom quote. No obligation.</p>
+        <div class="contact-details">
+          <div class="contact-item">
+            <div class="contact-item-icon">📞</div>
+            <div>
+              <div class="contact-item-label">Phone</div>
+              <div class="contact-item-val"><a href="tel:8557827667">855-RV-ARMOR (855-782-7667)</a></div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">✉️</div>
+            <div>
+              <div class="contact-item-label">Email</div>
+              <div class="contact-item-val"><a href="mailto:info@rv-armor.com">info@rv-armor.com</a></div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">📍</div>
+            <div>
+              <div class="contact-item-label">Location</div>
+              <div class="contact-item-val">Based in Florida — Serving All 48 States</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">⏱️</div>
+            <div>
+              <div class="contact-item-label">Response Time</div>
+              <div class="contact-item-val">We typically respond within 1 business day</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="contact-form-wrap">
+        <div class="form-title">Get Your Free Quote</div>
+        <form id="quote-form" novalidate>
+          <div class="form-section-label">Your Information</div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="first-name">First Name *</label>
+              <input type="text" id="first-name" name="first_name" placeholder="John" required />
+            </div>
+            <div class="form-group">
+              <label for="last-name">Last Name *</label>
+              <input type="text" id="last-name" name="last_name" placeholder="Smith" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="phone">Phone *</label>
+              <input type="tel" id="phone" name="phone" placeholder="(555) 000-0000" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email *</label>
+              <input type="email" id="email" name="email" placeholder="john@email.com" required />
+            </div>
+          </div>
+
+          <div class="form-section-label">Your RV</div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="rv-make">RV Make</label>
+              <input type="text" id="rv-make" name="rv_make" placeholder="e.g. Keystone" />
+            </div>
+            <div class="form-group">
+              <label for="rv-model">RV Model</label>
+              <input type="text" id="rv-model" name="rv_model" placeholder="e.g. Cougar" />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="rv-year">Year</label>
+              <input type="number" id="rv-year" name="rv_year" placeholder="e.g. 2015" min="1970" max="2026" />
+            </div>
+            <div class="form-group">
+              <label for="rv-length">RV Length</label>
+              <select id="rv-length" name="rv_length">
+                <option value="">Select length</option>
+                <option>10–15 ft</option>
+                <option>15–20 ft</option>
+                <option>20–25 ft</option>
+                <option>25–30 ft</option>
+                <option>30–35 ft</option>
+                <option>35–40 ft</option>
+                <option>40–45 ft</option>
+                <option>45–50 ft</option>
+                <option>50+ ft</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="roof-type">Current Roof Type</label>
+              <select id="roof-type" name="roof_type">
+                <option value="">Select type</option>
+                <option>Rubber / EPDM Membrane</option>
+                <option>Fiberglass</option>
+                <option>Metal</option>
+                <option>Unknown</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="has-damage">Existing Leak or Damage?</label>
+              <select id="has-damage" name="has_damage">
+                <option value="">Select one</option>
+                <option>Yes</option>
+                <option>No</option>
+                <option>Not Sure</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-section-label">Location &amp; Travel</div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="city">City</label>
+              <input type="text" id="city" name="city" placeholder="Your city" />
+            </div>
+            <div class="form-group">
+              <label for="state">State</label>
+              <input type="text" id="state" name="state" placeholder="State" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="referral">How did you hear about us?</label>
+            <select id="referral" name="referral">
+              <option value="">Select one</option>
+              <option>Google</option>
+              <option>Facebook</option>
+              <option>YouTube</option>
+              <option>Yahoo / Bing</option>
+              <option>Trailer Life Magazine</option>
+              <option>Tradeshow</option>
+              <option>From a Friend</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="comments">Additional Comments</label>
+            <textarea id="comments" name="comments" placeholder="Tell us anything else about your RV or situation..."></textarea>
+          </div>
+          <div class="form-check">
+            <input type="checkbox" id="sms-consent" name="sms_consent" />
+            <label for="sms-consent">I consent to receive text messages from RV Armor regarding my quote request. Message and data rates may apply. Reply STOP to opt out.</label>
+          </div>
+          <button type="submit" class="form-submit">Send My Quote Request →</button>
+          <p class="form-note">By submitting, you agree to our <a href="#" style="color:var(--orange);">Privacy Policy</a> and <a href="#" style="color:var(--orange);">Terms &amp; Conditions</a>.</p>
+        </form>
+        <div class="form-success" id="form-success">
+          🎉 Thank you! We've received your quote request and will be in touch within 1 business day.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer id="footer">
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <div class="logo-sq">RV</div>
+          RV Armor
+        </div>
+        <p class="footer-tagline">The Last RV Roof You Will Ever Need.<br/>Seamless. Permanent. Guaranteed for Life.</p>
+        <div style="margin-top:16px;font-size:.875rem;">
+          <a href="tel:8557827667" style="color:rgba(255,255,255,.7);display:block;margin-bottom:4px;">📞 855-RV-ARMOR (855-782-7667)</a>
+          <a href="mailto:info@rv-armor.com" style="color:rgba(255,255,255,.7);">✉️ info@rv-armor.com</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Our System</h4>
+        <ul>
+          <li><a href="#how-it-works">How It Works</a></li>
+          <li><a href="#advantages">Advantages</a></li>
+          <li><a href="#compatibility">Compatibility</a></li>
+          <li><a href="#warranty">Warranty</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#insurance">Insurance</a></li>
+          <li><a href="#testimonials">Reviews</a></li>
+          <li><a href="#careers">Careers / Techs</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#video">Watch Videos</a></li>
+          <li><a href="https://rv-armor.com/wp-content/uploads/2018/12/RV-Armor-Tough-Skin-Brochure.pdf" target="_blank" rel="noopener">Download Brochure</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms &amp; Conditions</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 RV Armor, Inc. All rights reserved. Based in Florida — Serving the Continental USA.</span>
+      <div style="display:flex;gap:16px;">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms &amp; Conditions</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== SCROLL TOP ===== -->
+<button id="scroll-top" aria-label="Scroll to top">↑</button>
+
+<!-- ===== SCRIPTS ===== -->
+<script>
+  // ----- Nav scroll effect -----
+  const header = document.getElementById('header');
+  window.addEventListener('scroll', () => {
+    header.classList.toggle('scrolled', window.scrollY > 40);
+  }, { passive: true });
+
+  // ----- Mobile menu -----
+  const hamburger = document.getElementById('hamburger');
+  const mobileMenu = document.getElementById('mobile-menu');
+  hamburger.addEventListener('click', () => {
+    const open = mobileMenu.style.display === 'flex';
+    mobileMenu.style.display = open ? 'none' : 'flex';
+    hamburger.setAttribute('aria-expanded', String(!open));
+  });
+  document.querySelectorAll('.mobile-nav-link').forEach(link => {
+    link.addEventListener('click', () => {
+      mobileMenu.style.display = 'none';
+      hamburger.setAttribute('aria-expanded', 'false');
+    });
+  });
+
+  // ----- FAQ accordion -----
+  document.querySelectorAll('.faq-question').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const expanded = btn.getAttribute('aria-expanded') === 'true';
+      // Close all
+      document.querySelectorAll('.faq-question').forEach(b => {
+        b.setAttribute('aria-expanded', 'false');
+        b.nextElementSibling.classList.remove('open');
+      });
+      if (!expanded) {
+        btn.setAttribute('aria-expanded', 'true');
+        btn.nextElementSibling.classList.add('open');
+      }
+    });
+  });
+
+  // ----- Scroll-to-top -----
+  const scrollBtn = document.getElementById('scroll-top');
+  window.addEventListener('scroll', () => {
+    scrollBtn.classList.toggle('visible', window.scrollY > 400);
+  }, { passive: true });
+  scrollBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+  // ----- Fade-in on scroll -----
+  const fadeEls = document.querySelectorAll('.fade-in');
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0.12, rootMargin: '0px 0px -40px 0px' }
+  );
+  fadeEls.forEach(el => observer.observe(el));
+
+  // ----- Contact form -----
+  const form = document.getElementById('quote-form');
+  const success = document.getElementById('form-success');
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const required = form.querySelectorAll('[required]');
+    let valid = true;
+    required.forEach(field => {
+      field.style.borderColor = '';
+      if (!field.value.trim()) {
+        field.style.borderColor = '#e05';
+        valid = false;
+      }
+    });
+    if (!valid) {
+      const first = form.querySelector('[required][style*="e05"]');
+      if (first) first.focus();
+      return;
+    }
+    // Simulate form submission
+    const btn = form.querySelector('.form-submit');
+    btn.textContent = 'Sending…';
+    btn.disabled = true;
+    setTimeout(() => {
+      form.style.display = 'none';
+      success.style.display = 'block';
+    }, 900);
+  });
+
+  // ----- Phone formatting -----
+  const phoneInput = document.getElementById('phone');
+  phoneInput.addEventListener('input', () => {
+    let v = phoneInput.value.replace(/\D/g, '');
+    if (v.length >= 10) v = `(${v.slice(0,3)}) ${v.slice(3,6)}-${v.slice(6,10)}`;
+    else if (v.length >= 6) v = `(${v.slice(0,3)}) ${v.slice(3,6)}-${v.slice(6)}`;
+    else if (v.length >= 3) v = `(${v.slice(0,3)}) ${v.slice(3)}`;
+    phoneInput.value = v;
+  });
+
+  // ----- Smooth scroll for anchor links -----
+  document.querySelectorAll('a[href^="#"]').forEach(link => {
+    link.addEventListener('click', (e) => {
+      const target = document.querySelector(link.getAttribute('href'));
+      if (target) {
+        e.preventDefault();
+        const offset = 80;
+        const top = target.getBoundingClientRect().top + window.scrollY - offset;
+        window.scrollTo({ top, behavior: 'smooth' });
+      }
+    });
+  });
+</script>
+</body>
+</html>
